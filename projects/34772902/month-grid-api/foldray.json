@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "slug": "month-grid-api",
+  "ownerGithubId": "34772902",
+  "title": "公历月历 API",
+  "description": "用一次 HTTP 请求取得指定月份的周历网格。每周从星期一开始，适合日历组件、排班和闰年示例。",
+  "category": "BACKEND",
+  "license": "MIT",
+  "sourceDir": "source",
+  "links": {}
+}
