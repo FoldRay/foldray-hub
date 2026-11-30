@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "slug": "meeting-clock",
+  "ownerGithubId": "34772902",
+  "title": "跨时区会议钟",
+  "description": "选择本地会议时间，同时查看上海、伦敦和纽约的日期与时间。使用系统时区规则，可离线运行的 macOS 桌面应用。",
+  "category": "APP",
+  "license": "MIT",
+  "sourceDir": "source",
+  "links": {}
+}
