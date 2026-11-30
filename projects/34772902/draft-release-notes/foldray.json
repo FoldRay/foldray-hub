@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "slug": "draft-release-notes",
+  "ownerGithubId": "34772902",
+  "title": "更新说明助手",
+  "description": "把提交摘要或 PR 清单整理成面向使用者的中文更新说明，合并重复记录，并区分已交付与计划中的变更。",
+  "category": "SKILL",
+  "license": "MIT",
+  "sourceDir": "source",
+  "links": {}
+}
