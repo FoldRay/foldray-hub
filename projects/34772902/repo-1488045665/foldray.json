@@ -1,11 +1,8 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "slug": "repo-1488045665",
   "ownerGithubId": "34772902",
   "title": "PingPong",
   "description": "让 Codex、agy 和其他本机 AI agent 通过 MCP 互相邀请，在同一讨论室交流。",
-  "category": "OTHER",
-  "license": "MIT",
-  "sourceDir": "source",
-  "links": {}
+  "repositoryUrl": "https://github.com/314857493/PingPong"
 }
